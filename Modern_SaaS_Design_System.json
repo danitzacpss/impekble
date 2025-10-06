@@ -1,0 +1,457 @@
+{
+  "designSystem": {
+    "metadata": {
+      "name": "Modern SaaS Platform Design System",
+      "version": "2.0",
+      "theme": "dark",
+      "style": "elegant-modern-youthful",
+      "targetAudience": "tech-savvy professionals, startups, modern enterprises"
+    },
+    "colorPalette": {
+      "mode": "dark",
+      "primary": {
+        "50": "#E6F0FF",
+        "100": "#CCE0FF",
+        "200": "#99C2FF",
+        "300": "#66A3FF",
+        "400": "#3385FF",
+        "500": "#0066FF",
+        "600": "#0052CC",
+        "700": "#003D99",
+        "800": "#002966",
+        "900": "#001433"
+      },
+      "accent": {
+        "electric": "#00F0FF",
+        "neon": "#7B61FF",
+        "sunset": "#FF6B9D",
+        "lime": "#00FF94"
+      },
+      "neutral": {
+        "background": "#0A0E17",
+        "surface": "#131825",
+        "surfaceElevated": "#1A1F2E",
+        "surfaceHover": "#222738",
+        "border": "#2A3142",
+        "borderSubtle": "#1E2433"
+      },
+      "text": {
+        "primary": "#F8FAFC",
+        "secondary": "#94A3B8",
+        "tertiary": "#64748B",
+        "inverse": "#0F172A"
+      },
+      "semantic": {
+        "success": "#10B981",
+        "warning": "#F59E0B",
+        "error": "#EF4444",
+        "info": "#3B82F6"
+      },
+      "gradients": {
+        "hero": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+        "card": "linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%)",
+        "accent": "linear-gradient(90deg, #00F0FF 0%, #7B61FF 100%)",
+        "subtle": "linear-gradient(180deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0) 100%)"
+      }
+    },
+    "typography": {
+      "fontFamilies": {
+        "primary": "'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+        "display": "'Outfit', 'Inter', sans-serif",
+        "mono": "'JetBrains Mono', 'Fira Code', monospace"
+      },
+      "scale": {
+        "xs": "0.75rem",
+        "sm": "0.875rem",
+        "base": "1rem",
+        "lg": "1.125rem",
+        "xl": "1.25rem",
+        "2xl": "1.5rem",
+        "3xl": "1.875rem",
+        "4xl": "2.25rem",
+        "5xl": "3rem",
+        "6xl": "3.75rem",
+        "7xl": "4.5rem"
+      },
+      "weights": {
+        "light": 300,
+        "regular": 400,
+        "medium": 500,
+        "semibold": 600,
+        "bold": 700,
+        "extrabold": 800
+      },
+      "lineHeights": {
+        "tight": 1.25,
+        "normal": 1.5,
+        "relaxed": 1.75
+      },
+      "letterSpacing": {
+        "tighter": "-0.05em",
+        "tight": "-0.025em",
+        "normal": "0",
+        "wide": "0.025em",
+        "wider": "0.05em"
+      }
+    },
+    "spacing": {
+      "scale": "4px base unit",
+      "values": {
+        "0": "0",
+        "1": "0.25rem",
+        "2": "0.5rem",
+        "3": "0.75rem",
+        "4": "1rem",
+        "5": "1.25rem",
+        "6": "1.5rem",
+        "8": "2rem",
+        "10": "2.5rem",
+        "12": "3rem",
+        "16": "4rem",
+        "20": "5rem",
+        "24": "6rem",
+        "32": "8rem"
+      }
+    },
+    "layout": {
+      "maxWidth": {
+        "sm": "640px",
+        "md": "768px",
+        "lg": "1024px",
+        "xl": "1280px",
+        "2xl": "1536px",
+        "container": "1400px"
+      },
+      "breakpoints": {
+        "mobile": "320px",
+        "tablet": "768px",
+        "desktop": "1024px",
+        "wide": "1440px",
+        "ultrawide": "1920px"
+      },
+      "grid": {
+        "columns": 12,
+        "gap": "1.5rem",
+        "gapMobile": "1rem"
+      }
+    },
+    "components": {
+      "hero": {
+        "structure": "full-width section with gradient background",
+        "elements": [
+          "large heading with gradient text",
+          "supporting subtitle",
+          "CTA button(s)",
+          "hero visual (mockup, illustration, or animated element)"
+        ],
+        "styling": {
+          "background": "gradient with subtle animated particles or mesh gradient",
+          "height": "min-h-screen or 70vh",
+          "padding": "8rem 0 to 12rem 0",
+          "alignment": "center or asymmetric with 60/40 split"
+        },
+        "modernTouches": [
+          "glassmorphism effect on overlays",
+          "subtle parallax scrolling",
+          "animated gradient that shifts",
+          "floating UI elements with micro-interactions"
+        ]
+      },
+      "navigationBar": {
+        "structure": "fixed or sticky header",
+        "height": "64px to 80px",
+        "styling": {
+          "background": "rgba(10, 14, 23, 0.8)",
+          "backdropFilter": "blur(12px)",
+          "border": "1px solid rgba(255, 255, 255, 0.05)",
+          "boxShadow": "0 4px 24px rgba(0, 0, 0, 0.4)"
+        },
+        "elements": [
+          "logo (left)",
+          "navigation links (center or left)",
+          "CTA button + user menu (right)",
+          "mobile hamburger menu"
+        ],
+        "interactions": {
+          "linkHover": "underline animation from center or color shift",
+          "scrollBehavior": "background opacity increases",
+          "activeState": "subtle glow or accent border bottom"
+        }
+      },
+      "card": {
+        "structure": "container for modular content",
+        "variants": ["feature", "pricing", "dashboard-widget", "team-member", "solution-module"],
+        "styling": {
+          "background": "rgba(26, 31, 46, 0.6)",
+          "border": "1px solid rgba(255, 255, 255, 0.08)",
+          "borderRadius": "16px to 24px",
+          "padding": "1.5rem to 2.5rem",
+          "backdropFilter": "blur(8px)",
+          "boxShadow": "0 8px 32px rgba(0, 0, 0, 0.3)"
+        },
+        "hoverEffect": {
+          "transform": "translateY(-4px)",
+          "boxShadow": "0 12px 48px rgba(102, 126, 234, 0.2)",
+          "border": "1px solid rgba(102, 126, 234, 0.3)",
+          "transition": "all 0.3s cubic-bezier(0.4, 0, 0.2, 1)"
+        },
+        "innerElements": [
+          "icon or image (top)",
+          "heading",
+          "description text",
+          "optional CTA or metadata"
+        ]
+      },
+      "button": {
+        "variants": {
+          "primary": {
+            "background": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+            "color": "#FFFFFF",
+            "padding": "0.75rem 2rem",
+            "borderRadius": "12px",
+            "fontWeight": 600,
+            "hoverEffect": "brightness(1.1) + scale(1.02)",
+            "boxShadow": "0 4px 16px rgba(102, 126, 234, 0.4)"
+          },
+          "secondary": {
+            "background": "transparent",
+            "border": "2px solid rgba(255, 255, 255, 0.2)",
+            "color": "#F8FAFC",
+            "hoverEffect": "background: rgba(255, 255, 255, 0.05)"
+          },
+          "ghost": {
+            "background": "transparent",
+            "color": "#94A3B8",
+            "hoverEffect": "color: #F8FAFC"
+          }
+        },
+        "sizes": {
+          "sm": "0.5rem 1rem, text-sm",
+          "md": "0.75rem 1.5rem, text-base",
+          "lg": "1rem 2rem, text-lg"
+        },
+        "iconSupport": true,
+        "loadingState": true
+      },
+      "input": {
+        "styling": {
+          "background": "rgba(26, 31, 46, 0.8)",
+          "border": "1px solid rgba(255, 255, 255, 0.1)",
+          "borderRadius": "10px",
+          "padding": "0.875rem 1rem",
+          "color": "#F8FAFC",
+          "fontSize": "1rem"
+        },
+        "focusState": {
+          "border": "1px solid #667eea",
+          "boxShadow": "0 0 0 3px rgba(102, 126, 234, 0.1)",
+          "outline": "none"
+        },
+        "placeholderColor": "#64748B"
+      },
+      "dashboard": {
+        "layout": "sidebar + main content area",
+        "sidebar": {
+          "width": "240px to 280px",
+          "background": "rgba(19, 24, 37, 0.95)",
+          "border": "1px solid rgba(255, 255, 255, 0.05)",
+          "collapsible": true
+        },
+        "widgets": [
+          "stat cards with icons and trends",
+          "chart containers with glassmorphism",
+          "data tables with hover states",
+          "progress indicators with gradients"
+        ],
+        "chartStyles": {
+          "lineColor": "#667eea",
+          "areaGradient": "rgba(102, 126, 234, 0.2) to transparent",
+          "gridColor": "rgba(255, 255, 255, 0.05)",
+          "tooltipBackground": "rgba(26, 31, 46, 0.95)"
+        }
+      },
+      "moduleCard": {
+        "description": "cards showcasing product features or solutions",
+        "structure": "image/icon + overlay with text",
+        "styling": {
+          "aspectRatio": "16:9 or 4:3",
+          "borderRadius": "20px",
+          "overflow": "hidden",
+          "position": "relative"
+        },
+        "overlay": {
+          "background": "linear-gradient(180deg, rgba(10, 14, 23, 0) 0%, rgba(10, 14, 23, 0.9) 100%)",
+          "padding": "2rem",
+          "textAlignment": "bottom-left or center"
+        },
+        "hoverEffect": {
+          "imageScale": "1.05",
+          "overlayOpacity": "increase",
+          "transform": "translateY(-8px)"
+        }
+      }
+    },
+    "effects": {
+      "glassmorphism": {
+        "background": "rgba(255, 255, 255, 0.05)",
+        "backdropFilter": "blur(10px)",
+        "border": "1px solid rgba(255, 255, 255, 0.1)",
+        "boxShadow": "0 8px 32px rgba(0, 0, 0, 0.3)"
+      },
+      "glow": {
+        "boxShadow": "0 0 20px rgba(102, 126, 234, 0.5), 0 0 40px rgba(102, 126, 234, 0.3)",
+        "usage": "hover states, active elements, CTAs"
+      },
+      "elevation": {
+        "level1": "0 2px 8px rgba(0, 0, 0, 0.3)",
+        "level2": "0 4px 16px rgba(0, 0, 0, 0.3)",
+        "level3": "0 8px 32px rgba(0, 0, 0, 0.4)",
+        "level4": "0 16px 48px rgba(0, 0, 0, 0.5)"
+      },
+      "animations": {
+        "fadeIn": {
+          "duration": "0.5s",
+          "easing": "ease-out"
+        },
+        "slideUp": {
+          "duration": "0.6s",
+          "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+          "translate": "0, 20px to 0, 0"
+        },
+        "scaleIn": {
+          "duration": "0.4s",
+          "easing": "cubic-bezier(0.34, 1.56, 0.64, 1)",
+          "scale": "0.9 to 1"
+        },
+        "shimmer": {
+          "description": "loading skeleton animation",
+          "gradient": "linear-gradient(90deg, transparent, rgba(255,255,255,0.05), transparent)",
+          "duration": "1.5s",
+          "iteration": "infinite"
+        }
+      },
+      "transitions": {
+        "default": "all 0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+        "fast": "all 0.15s ease-out",
+        "slow": "all 0.5s ease-in-out"
+      }
+    },
+    "patterns": {
+      "waveBackground": {
+        "description": "organic wave shapes at section boundaries",
+        "implementation": "SVG paths with smooth curves",
+        "colors": "gradient fills matching section themes",
+        "placement": "bottom of hero, between sections"
+      },
+      "dotGrid": {
+        "description": "subtle dot pattern for backgrounds",
+        "implementation": "repeating radial gradient or SVG pattern",
+        "opacity": "0.05 to 0.1",
+        "size": "20px to 30px spacing"
+      },
+      "meshGradient": {
+        "description": "multi-color gradient with soft blending",
+        "colors": ["#667eea", "#764ba2", "#f093fb", "#4facfe"],
+        "blur": "heavy",
+        "animation": "slow position shift"
+      },
+      "floatingElements": {
+        "description": "decorative shapes with parallax",
+        "shapes": ["circles", "squares", "abstract blobs"],
+        "animation": "subtle float movement",
+        "opacity": "0.05 to 0.15"
+      }
+    },
+    "iconography": {
+      "style": "outline or duotone",
+      "library": "Lucide, Heroicons, or custom",
+      "sizes": {
+        "sm": "16px",
+        "md": "24px",
+        "lg": "32px",
+        "xl": "48px"
+      },
+      "treatment": {
+        "color": "accent gradient or solid",
+        "background": "circular badge with glassmorphism",
+        "animation": "subtle pulse or glow on hover"
+      }
+    },
+    "imagery": {
+      "style": "modern, high-quality, with depth",
+      "treatment": [
+        "subtle shadow or glow",
+        "rounded corners (16px to 24px)",
+        "optional gradient overlay",
+        "aspect ratios maintained"
+      ],
+      "illustrations": {
+        "style": "isometric, 3D, or abstract",
+        "colors": "match brand palette with gradients",
+        "usage": "hero sections, empty states, feature explanations"
+      }
+    },
+    "accessibility": {
+      "colorContrast": "WCAG AAA compliant (7:1 minimum for text)",
+      "focusIndicators": "2px solid accent color with 3px offset",
+      "keyboardNavigation": "all interactive elements accessible via keyboard",
+      "reducedMotion": "respect prefers-reduced-motion media query",
+      "semanticHTML": "proper heading hierarchy and ARIA labels"
+    },
+    "responsiveStrategy": {
+      "approach": "mobile-first",
+      "breakpointBehavior": {
+        "mobile": "single column, full-width cards, simplified nav",
+        "tablet": "2-column grids, side-by-side content",
+        "desktop": "multi-column, full feature sets, enhanced interactions"
+      },
+      "typography": {
+        "mobile": "scale down by 10-20%",
+        "desktop": "full scale with generous spacing"
+      },
+      "spacing": {
+        "mobile": "tighter (16px to 24px)",
+        "desktop": "generous (32px to 64px)"
+      }
+    },
+    "microInteractions": {
+      "buttonClick": "scale down to 0.98 then back",
+      "cardHover": "lift + glow + border highlight",
+      "linkHover": "underline slide-in from left",
+      "inputFocus": "border color change + glow",
+      "toggleSwitch": "smooth slide with spring easing",
+      "notification": "slide in from top-right with bounce",
+      "loading": "skeleton shimmer or spinner with gradient"
+    },
+    "contentStructure": {
+      "hero": {
+        "heading": "large, bold, attention-grabbing",
+        "subheading": "descriptive, value-focused",
+        "cta": "action-oriented, visible"
+      },
+      "featureSection": {
+        "layout": "grid of cards (2-3 columns)",
+        "cardContent": "icon + title + brief description",
+        "spacing": "generous between cards"
+      },
+      "moduleShowcase": {
+        "layout": "stacked or staggered cards",
+        "visualHierarchy": "alternating image/content sides",
+        "content": "title + short description + optional tags"
+      },
+      "footer": {
+        "layout": "multi-column link groups",
+        "elements": ["logo", "navigation links", "social icons", "legal links"],
+        "styling": "darker background, smaller text, subtle dividers"
+      }
+    },
+    "designPrinciples": {
+      "clarity": "clear hierarchy, scannable content, obvious CTAs",
+      "elegance": "refined details, subtle animations, premium feel",
+      "modernity": "contemporary aesthetics, cutting-edge techniques, fresh",
+      "youthfulness": "vibrant accents, playful interactions, energetic",
+      "consistency": "uniform spacing, predictable patterns, cohesive system",
+      "performance": "optimized assets, smooth animations, fast load times"
+    }
+  }
+}
