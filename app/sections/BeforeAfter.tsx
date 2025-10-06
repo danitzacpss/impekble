@@ -32,14 +32,15 @@ export default function BeforeAfter() {
           </p>
         </div>
 
-        <div className="relative w-full aspect-[3/4] md:aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl">
+        <div className="relative w-full aspect-[3/4] md:aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl bg-slate-900">
           <div className="absolute inset-0 w-full h-full">
             <Image
               src="/before-after-hero.png"
               alt="Despues de limpieza"
               fill
               sizes="100vw"
-              className="object-cover"
+              className="object-cover object-center"
+              style={{ objectFit: 'cover' }}
               priority
             />
           </div>
@@ -53,7 +54,8 @@ export default function BeforeAfter() {
               alt="Antes de limpieza"
               fill
               sizes="100vw"
-              className="object-cover"
+              className="object-cover object-center"
+              style={{ objectFit: 'cover' }}
               priority
             />
             <div className="absolute inset-0 bg-black/30"></div>

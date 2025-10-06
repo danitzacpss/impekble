@@ -44,7 +44,7 @@ export default function Contact() {
                 </div>
                 <h3 className="text-xl font-bold text-slate-900 mb-2">Email</h3>
                 <p className="text-slate-600">Respuesta en menos de 24 horas</p>
-                <p className="text-primary-600 font-semibold mt-3">hola@impekble.com</p>
+                <p className="text-primary-600 font-semibold mt-3">contacto@impekble.cl</p>
               </div>
             </div>
 

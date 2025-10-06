@@ -6,12 +6,11 @@ export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const menuItems = [
+    { label: "Cómo funciona", href: "#como-funciona" },
     { label: "Productos", href: "#productos" },
     { label: "Soluciones", href: "#soluciones" },
     { label: "Precios", href: "#precios" },
-    { label: "Recursos", href: "#faqs", hiddenOnMobile: true },
     { label: "Empresa", href: "#empresa" },
-    { label: "Integraciones", href: "#integraciones" },
     { label: "Contacto", href: "#contacto" },
   ];
 
@@ -31,16 +30,14 @@ export default function Header() {
 
           <div className="hidden lg:flex lg:items-center lg:space-x-8">
             {menuItems.map((item) => (
-              !item.hiddenOnMobile && (
-                <a
-                  key={item.href}
-                  href={item.href}
-                  className="relative text-slate-700 hover:text-blue-600 transition-colors text-sm font-semibold group"
-                >
-                  {item.label}
-                  <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-blue-600 to-indigo-600 group-hover:w-full transition-all duration-300 rounded-full"></span>
-                </a>
-              )
+              <a
+                key={item.href}
+                href={item.href}
+                className="relative text-slate-700 hover:text-blue-600 transition-colors text-sm font-semibold group"
+              >
+                {item.label}
+                <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-blue-600 to-indigo-600 group-hover:w-full transition-all duration-300 rounded-full"></span>
+              </a>
             ))}
             <a
               href="#cta"
