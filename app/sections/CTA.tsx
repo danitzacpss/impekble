@@ -1,12 +1,17 @@
+"use client";
+
 import Section from "@/app/components/Section";
+import { useScrollAnimation } from "@/app/hooks/useScrollAnimation";
 
 export default function CTA() {
+  const { ref, isVisible } = useScrollAnimation();
+
   return (
     <Section id="cta" className="relative overflow-hidden">
       {/* Background decorations */}
       <div className="absolute inset-0 bg-mesh-gradient opacity-10 -z-10"></div>
 
-      <div className="relative bg-gradient-brand rounded-3xl p-16 md:p-20 text-center text-white shadow-glow-lg overflow-hidden">
+      <div className={`relative bg-gradient-brand rounded-3xl p-16 md:p-20 text-center text-white shadow-glow-lg overflow-hidden transition-all duration-1000 ${isVisible ? 'opacity-100 scale-100' : 'opacity-0 scale-95'}`} ref={ref}>
         {/* Animated background elements */}
         <div className="absolute top-0 left-0 w-72 h-72 bg-white/10 rounded-full blur-3xl animate-pulse-slow"></div>
         <div className="absolute bottom-0 right-0 w-96 h-96 bg-white/10 rounded-full blur-3xl animate-pulse-slow" style={{animationDelay: '2s'}}></div>

@@ -1,6 +1,10 @@
+"use client";
+
 import Section from "@/app/components/Section";
+import { useScrollAnimation } from "@/app/hooks/useScrollAnimation";
 
 export default function HowItWorks() {
+  const { ref, isVisible } = useScrollAnimation();
   const steps = [
     {
       number: "1",
@@ -96,9 +100,9 @@ export default function HowItWorks() {
 
   return (
     <Section id="como-funciona" background="white">
-      <div className="max-w-6xl mx-auto">
+      <div className="max-w-6xl mx-auto" ref={ref}>
         {/* How it works - 3 steps */}
-        <div className="text-center mb-20">
+        <div className={`text-center mb-20 transition-all duration-700 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
           <div className="inline-block mb-4">
             <span className="px-4 py-2 bg-primary-100 text-primary-700 rounded-full text-sm font-bold border border-primary-200">
               ⚡ Cómo funciona nuestro producto
@@ -118,8 +122,8 @@ export default function HowItWorks() {
               {steps.map((step, index) => (
                 <div
                   key={step.number}
-                  className="group relative"
-                  style={{animationDelay: `${index * 150}ms`}}
+                  className={`group relative transition-all duration-700 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}
+                  style={{ transitionDelay: `${index * 150}ms` }}
                 >
                   {/* Card */}
                   <div className="relative bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 border-2 border-blue-100 hover:border-blue-300 hover:-translate-y-2">

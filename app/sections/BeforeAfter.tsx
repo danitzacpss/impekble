@@ -3,9 +3,11 @@
 import { useState } from "react";
 import Image from "next/image";
 import Section from "@/app/components/Section";
+import { useScrollAnimation } from "@/app/hooks/useScrollAnimation";
 
 export default function BeforeAfter() {
   const [sliderPosition, setSliderPosition] = useState(50);
+  const { ref, isVisible } = useScrollAnimation();
 
   const handleSliderChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     setSliderPosition(Number(e.target.value));
@@ -15,8 +17,8 @@ export default function BeforeAfter() {
 
   return (
     <Section id="antes-despues" background="white" className="relative overflow-hidden">
-      <div className="max-w-5xl mx-auto">
-        <div className="text-center mb-12">
+      <div className="max-w-5xl mx-auto" ref={ref}>
+        <div className={`text-center mb-12 transition-all duration-700 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
           <div className="inline-block mb-4">
             <span className="px-4 py-2 bg-white text-blue-700 rounded-full text-sm font-bold border-2 border-blue-200 shadow-lg">
               ✨ Resultados Impekbles
@@ -32,7 +34,7 @@ export default function BeforeAfter() {
           </p>
         </div>
 
-        <div className="relative w-full aspect-[3/4] md:aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl bg-slate-900">
+        <div className={`relative w-full aspect-[3/4] md:aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl bg-slate-900 transition-all duration-1000 ${isVisible ? 'opacity-100 scale-100' : 'opacity-0 scale-95'}`} style={{ transitionDelay: '200ms' }}>
           <div className="absolute inset-0 w-full h-full">
             <Image
               src="/before-after-hero.png"

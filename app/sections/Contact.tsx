@@ -1,15 +1,20 @@
+"use client";
+
 import Section from "@/app/components/Section";
 import ContactForm from "@/app/components/ContactForm";
+import { useScrollAnimation } from "@/app/hooks/useScrollAnimation";
 
 export default function Contact() {
+  const { ref, isVisible } = useScrollAnimation();
+
   return (
     <Section id="contacto" className="relative overflow-hidden">
       {/* Background decorations */}
       <div className="absolute top-0 left-0 w-96 h-96 bg-accent-500 rounded-full blur-3xl opacity-10 -z-10"></div>
       <div className="absolute bottom-0 right-0 w-96 h-96 bg-primary-600 rounded-full blur-3xl opacity-10 -z-10"></div>
 
-      <div className="max-w-5xl mx-auto">
-        <div className="text-center mb-16">
+      <div className="max-w-5xl mx-auto" ref={ref}>
+        <div className={`text-center mb-16 transition-all duration-700 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
           <div className="inline-block mb-6">
             <span className="px-5 py-2 bg-gradient-to-r from-accent-100 to-primary-100 text-primary-700 rounded-full text-sm font-bold border border-primary-200 shadow-sm">
               💬 Hablemos
@@ -32,7 +37,7 @@ export default function Contact() {
 
         <div className="grid lg:grid-cols-2 gap-12 items-start">
           {/* Left side - Info cards */}
-          <div className="space-y-6">
+          <div className={`space-y-6 transition-all duration-700 ${isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-10'}`} style={{ transitionDelay: '100ms' }}>
             <div className="bg-gradient-to-br from-white to-primary-50/30 rounded-3xl p-8 shadow-card border-2 border-primary-100/50 relative overflow-hidden group hover:shadow-card-hover transition-all duration-300">
               <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-br from-accent-400 to-primary-600 rounded-full opacity-0 group-hover:opacity-10 blur-3xl transition-all duration-500"></div>
 
@@ -78,7 +83,7 @@ export default function Contact() {
           </div>
 
           {/* Right side - Form */}
-          <div>
+          <div className={`transition-all duration-700 ${isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-10'}`} style={{ transitionDelay: '200ms' }}>
             <ContactForm />
           </div>
         </div>

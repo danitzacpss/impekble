@@ -1,8 +1,13 @@
+"use client";
+
 import Section from "@/app/components/Section";
 import SolutionCard from "@/app/components/SolutionCard";
 import { solutions } from "@/app/content/solutions";
+import { useScrollAnimation } from "@/app/hooks/useScrollAnimation";
 
 export default function Solutions() {
+  const { ref, isVisible } = useScrollAnimation();
+
   return (
     <Section id="soluciones" background="slate" className="relative overflow-hidden">
       {/* Background pattern */}
@@ -10,7 +15,7 @@ export default function Solutions() {
         <div className="absolute inset-0" style={{backgroundImage: 'linear-gradient(rgba(37, 99, 235, 0.3) 1px, transparent 1px), linear-gradient(90deg, rgba(37, 99, 235, 0.3) 1px, transparent 1px)', backgroundSize: '50px 50px'}}></div>
       </div>
 
-      <div className="relative text-center mb-12">
+      <div className={`relative text-center mb-12 transition-all duration-700 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`} ref={ref}>
         <div className="inline-block mb-4">
           <span className="px-4 py-2 bg-white text-blue-700 rounded-full text-sm font-bold border-2 border-blue-200 shadow-lg">
             💼 Para Cada Industria
@@ -28,7 +33,13 @@ export default function Solutions() {
 
       <div className="relative grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {solutions.map((solution, index) => (
-          <SolutionCard key={index} solution={solution} />
+          <div
+            key={index}
+            className={`transition-all duration-700 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}
+            style={{ transitionDelay: `${index * 100}ms` }}
+          >
+            <SolutionCard solution={solution} />
+          </div>
         ))}
       </div>
     </Section>

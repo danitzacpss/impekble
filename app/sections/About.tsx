@@ -1,7 +1,12 @@
+"use client";
+
 import Section from "@/app/components/Section";
 import { companyValues, companyMission } from "@/app/content/company";
+import { useScrollAnimation } from "@/app/hooks/useScrollAnimation";
 
 export default function About() {
+  const { ref, isVisible } = useScrollAnimation();
+
   return (
     <Section id="empresa" background="slate" className="relative overflow-hidden">
       {/* Background pattern */}
@@ -9,8 +14,8 @@ export default function About() {
         <div className="absolute inset-0" style={{backgroundImage: 'linear-gradient(rgba(37, 99, 235, 0.3) 2px, transparent 2px), linear-gradient(90deg, rgba(37, 99, 235, 0.3) 2px, transparent 2px)', backgroundSize: '60px 60px'}}></div>
       </div>
 
-      <div className="max-w-5xl mx-auto relative">
-        <div className="text-center mb-16">
+      <div className="max-w-5xl mx-auto relative" ref={ref}>
+        <div className={`text-center mb-16 transition-all duration-700 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
           <div className="inline-block mb-6">
             <span className="px-5 py-2 bg-white text-primary-700 rounded-full text-sm font-bold border-2 border-primary-200 shadow-lg">
               🏢 Nuestra Empresa
@@ -30,12 +35,13 @@ export default function About() {
 
         {/* Values Section */}
         <div className="mb-12">
-          <h3 className="text-2xl font-bold text-slate-900 mb-8 text-center">Nuestros valores</h3>
+          <h3 className={`text-2xl font-bold text-slate-900 mb-8 text-center transition-all duration-700 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`} style={{ transitionDelay: '100ms' }}>Nuestros valores</h3>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
             {companyValues.map((value, index) => (
               <div
                 key={index}
-                className="group bg-white rounded-2xl p-6 shadow-card hover:shadow-card-hover transition-all duration-300 hover:-translate-y-2 border-2 border-primary-100/50 hover:border-primary-200 text-center relative overflow-hidden"
+                className={`group bg-white rounded-2xl p-6 shadow-card hover:shadow-card-hover transition-all duration-700 hover:-translate-y-2 border-2 border-primary-100/50 hover:border-primary-200 text-center relative overflow-hidden ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}
+                style={{ transitionDelay: `${200 + index * 75}ms` }}
               >
                 {/* Gradient overlay */}
                 <div className="absolute inset-0 bg-gradient-to-br from-accent-500/0 to-primary-600/0 group-hover:from-accent-500/5 group-hover:to-primary-600/5 transition-all duration-500 rounded-2xl"></div>
@@ -63,7 +69,7 @@ export default function About() {
         </div>
 
         {/* Mission Section */}
-        <div className="bg-gradient-to-br from-white to-primary-50/30 rounded-3xl p-10 md:p-12 shadow-card-hover border-2 border-primary-100/50 relative overflow-hidden">
+        <div className={`bg-gradient-to-br from-white to-primary-50/30 rounded-3xl p-10 md:p-12 shadow-card-hover border-2 border-primary-100/50 relative overflow-hidden transition-all duration-700 ${isVisible ? 'opacity-100 scale-100' : 'opacity-0 scale-95'}`} style={{ transitionDelay: '500ms' }}>
           {/* Decorative gradient */}
           <div className="absolute top-0 right-0 w-64 h-64 bg-gradient-to-br from-accent-400 to-primary-600 rounded-full opacity-10 blur-3xl"></div>
 

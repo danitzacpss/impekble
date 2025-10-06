@@ -1,3 +1,5 @@
+"use client";
+
 export default function Hero() {
   return (
     <section id="hero" className="relative overflow-hidden bg-gradient-to-br from-blue-500 via-blue-600 to-blue-800">
@@ -20,16 +22,16 @@ export default function Hero() {
       <div className="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 lg:py-32 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           {/* Left content */}
-          <div>
+          <div className="space-y-6">
             {/* Badge */}
-            <div className="inline-block mb-6">
+            <div className="inline-block mb-6 animate-fade-in-down">
               <span className="px-4 py-2 bg-white/20 backdrop-blur-sm text-white rounded-full text-xs font-semibold border border-white/30">
                 Plataforma de gestión inteligente
               </span>
             </div>
 
             {/* Main heading */}
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6 text-white">
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6 text-white animate-fade-in-up" style={{ animationDelay: '0.1s', animationFillMode: 'both' }}>
               Gestión <span className="text-blue-200">inteligente</span>
               <br />
               de limpieza y <span className="text-blue-200">lavandería</span>
@@ -38,12 +40,12 @@ export default function Hero() {
             </h1>
 
             {/* Subtitle */}
-            <p className="text-base md:text-lg text-blue-100 mb-8 leading-relaxed max-w-xl">
+            <p className="text-base md:text-lg text-blue-100 mb-8 leading-relaxed max-w-xl animate-fade-in-up" style={{ animationDelay: '0.2s', animationFillMode: 'both' }}>
               Asigna tareas, exige evidencia, mide calidad y paga comisiones, <span className="font-semibold text-white">todo desde un solo panel</span>
             </p>
 
             {/* CTA Buttons */}
-            <div className="flex flex-col sm:flex-row gap-4 mb-12">
+            <div className="flex flex-col sm:flex-row gap-4 mb-12 animate-fade-in-up" style={{ animationDelay: '0.3s', animationFillMode: 'both' }}>
               <a
                 href="#cta"
                 className="inline-flex items-center justify-center gap-2 bg-white text-blue-700 px-8 py-4 rounded-xl text-base font-semibold hover:bg-blue-50 transition-all duration-300 hover:scale-105 shadow-lg"
@@ -65,7 +67,7 @@ export default function Hero() {
             </div>
 
             {/* Stats */}
-            <div className="grid grid-cols-3 gap-6 pt-6 border-t border-white/20">
+            <div className="grid grid-cols-3 gap-6 pt-6 border-t border-white/20 animate-fade-in-up" style={{ animationDelay: '0.4s', animationFillMode: 'both' }}>
               <div>
                 <div className="text-3xl md:text-4xl font-bold text-white">500+</div>
                 <div className="text-xs text-blue-200 mt-1">Propiedades</div>
@@ -82,7 +84,7 @@ export default function Hero() {
           </div>
 
           {/* Right - MacBook mockup */}
-          <div className="relative">
+          <div className="relative animate-fade-in-right" style={{ animationDelay: '0.5s', animationFillMode: 'both' }}>
             {/* MacBook */}
             <div className="relative bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20">
               <div className="relative">
